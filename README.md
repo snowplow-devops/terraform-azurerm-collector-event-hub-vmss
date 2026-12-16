@@ -63,6 +63,8 @@ module "collector_lb" {
 module "collector_event_hub" {
   source  = "snowplow-devops/collector-event-hub-vmss/azurerm"
 
+  accept_limited_use_license = true
+
   name                = "collector-server"
   resource_group_name = var.resource_group_name
   subnet_id           = var.subnet_id_for_servers
